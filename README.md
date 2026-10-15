@@ -29,14 +29,15 @@ Gu, C. C., Lakatos, E., & Hamis, S. (2026).
 arXiv:2609.37352 [stat.ME]. https://doi.org/10.48550/arXiv.2609.37352
 
 ```bibtex
-@misc{gu2026mcmcconvergencegraphdiagnostic,
-      title={The MCMC convergence graph: a diagnostic for multimodal posteriors}, 
-      author={Cici Chen Gu and Eszter Lakatos and Sara Hamis},
-      year={2026},
-      eprint={2609.37352},
-      archivePrefix={arXiv},
-      primaryClass={stat.ME},
-      url={https://arxiv.org/abs/2609.37352}, 
+@misc{gu2026mcmc,
+  title         = {The {MCMC} convergence graph: a diagnostic for multimodal posteriors},
+  author        = {Gu, Cici Chen and Lakatos, Eszter and Hamis, Sara},
+  year          = {2026},
+  eprint        = {2609.37352},
+  archivePrefix = {arXiv},
+  primaryClass  = {stat.ME},
+  doi           = {10.48550/arXiv.2609.37352},
+  url           = {https://arxiv.org/abs/2609.37352}
 }
 ```
 
