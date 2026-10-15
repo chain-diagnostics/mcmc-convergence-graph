@@ -30,7 +30,7 @@ arXiv:2609.37352 [stat.ME]. https://doi.org/10.48550/arXiv.2609.37352
 
 ```bibtex
 @misc{gu2026mcmc,
-  title         = {The {MCMC} convergence graph: a diagnostic for multimodal posteriors},
+  title         = {The MCMC convergence graph: a diagnostic for multimodal posteriors},
   author        = {Gu, Cici Chen and Lakatos, Eszter and Hamis, Sara},
   year          = {2026},
   eprint        = {2609.37352},
