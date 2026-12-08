@@ -18,7 +18,7 @@ install.packages("devtools")
 devtools::install_github("chain-diagnostics/mcmc-convergence-graph")
 ```
 
-Experiment paper scripts are in [`paper_experiment/`](paper_experiment/).
+The simulation experiments are described in the preprint below.
 
 ## How to cite
 
